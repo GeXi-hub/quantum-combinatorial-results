@@ -2,6 +2,8 @@
 
 **gexi · 2026-12-23 · v1.5.0**
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25552388.svg)](https://doi.org/10.5281/zenodo.25552388) · [All versions (concept DOI)](https://doi.org/10.5281/zenodo.25552387) · [ORCID](https://orcid.org/0009-0009-3316-5622)
+
 **[Download the complete V1.5.0 archive](Quantum_Combinatorial_Results_v1.5.0.zip)** · 159 files including citation metadata · SHA-256: `5d0bb2ea2bfb4558a46d0694b0b1e8c9b538adb7b0f0c35ed798840615462dac`
 
 Browse the six subject collections directly via the theorem links below. The complete ZIP preserves all individual proofs, original source-code and certificate paths, and the manifest.
