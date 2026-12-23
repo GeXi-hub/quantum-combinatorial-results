@@ -1,5 +1,8 @@
 # Quantum information and combinatorial mathematics — selected results and proofs
 
+**[Fixed research references and incremental update citations](RESEARCH_UPDATES.md)**
+
+
 **gexi · 2026-12-23 · v1.5.0**
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25552388.svg)](https://doi.org/10.5281/zenodo.25552388) · [All versions (concept DOI)](https://doi.org/10.5281/zenodo.25552387) · [ORCID](https://orcid.org/0009-0009-3316-5622)
