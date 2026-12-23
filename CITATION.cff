@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use these research notes or verification certificates, please cite this release and its cited original sources."
+title: "Quantum Information and Combinatorial Mathematics: Selected Results and Proofs"
+authors:
+  - name: "gexi"
+version: "1.5.0"
+date-released: 2026-12-23
+repository-code: "https://github.com/GeXi-hub/quantum-combinatorial-results"
+type: software

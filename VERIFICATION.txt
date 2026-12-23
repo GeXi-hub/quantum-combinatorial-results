@@ -1,0 +1,26 @@
+V1.5.0 clean-copy verification, 2026-12-23
+All 23 entry points exited 0.
+
+PASS 01-ame-uniform-structure/33444_local_classes/verify.py
+PASS 01-ame-uniform-structure/33444_local_classes/verify_four.py
+PASS 01-ame-uniform-structure/33444_local_classes/verify_rigidity.py
+PASS 01-ame-uniform-structure/ame7_5_stabilizer_classification/verify_submission.sh
+PASS 01-ame-uniform-structure/verify_kronecker.py
+PASS 02-qoa-qmoa-structure/butson_full_frequency_bound/run.sh
+PASS 02-qoa-qmoa-structure/ququart8_extreme_states/verify.sh
+PASS 02-qoa-qmoa-structure/ququart8_extreme_states/verify_extensions.py
+PASS 03-msa/verify_six_body.py
+PASS 04-combinatorial-design/verify_latin4.py
+PASS 06-hadamard-mub/verify_er_pairs.py
+PASS 06-hadamard-mub/verify_local_completion.py
+PASS 06-hadamard-mub/verify_mub12.py
+PASS verification/verify.py
+PASS verification/verify_gf16_mother.py
+PASS verification/verify_gf9_nested.py
+PASS verification/verify_ghz_rows.py
+PASS verification/verify_hybrid_cuts.py
+PASS verification/verify_latin_trade7.py
+PASS verification/verify_opposite_faces.py
+PASS verification/verify_ququart_phase_curve.py
+PASS verification/verify_six_party_labels.py
+PASS verification/verify_weighted_3344.py
