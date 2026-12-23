@@ -1,0 +1,47 @@
+23 December 2026 — repository-update recheck. Source packages were independently rerun; verification holds only under listed construction assumptions.
+
+--- unweighted ---
+8 6
+9 5
+10 10
+11 4
+12 24
+13 9
+14 24
+15 22
+16 44
+17 23
+18 96
+19 30
+20 168
+21 123
+22 208
+23 94
+24 672
+25 260
+26 700
+27 472
+28 1552
+29 714
+13 28 36
+17 190 288
+29 191280 27166601078486057823306629804896585536000
+OK
+
+
+--- gf8 ---
+15 row [0, 1, 0, 4, 6, 3, 0, 0, 0, 0, 3, 6, 4, 0, 1] full rank 7 cuts 6435 orbits 232 Counter({30: 197, 15: 35})
+17 row [0, 1, 2, 5, 1, 5, 2, 2, 2, 2, 2, 2, 5, 1, 5, 2, 1] full rank 8 cuts 24310 orbits 750 Counter({34: 680, 17: 70})
+PASS
+
+
+--- targets ---
+586 (0, 1, 2, 4, 3, 5, 6, 7, 8, 9, 12, 11, 10) 11/2
+2163 (3, 1, 2, 0, 11, 5, 6, 7, 8, 9, 10, 4, 12) 979/184
+2239 (4, 1, 2, 11, 0, 5, 6, 7, 8, 9, 10, 3, 12) 979/184
+2725 (11, 8, 2, 3, 4, 5, 6, 7, 1, 9, 10, 0, 12) 11/2
+Verified cases 2796 maximum 11/2
+At least rank 8: 2796
+
+
+Additional weighted enumeration: all 10 recorded wN_q outputs exactly matched independently rerun whole.cpp (q=5,7,9).

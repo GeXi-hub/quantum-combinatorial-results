@@ -6,6 +6,10 @@
 
 **[Download the complete V1.5.0 archive](Quantum_Combinatorial_Results_v1.5.0.zip)** · 159 files including citation metadata · SHA-256: `5d0bb2ea2bfb4558a46d0694b0b1e8c9b538adb7b0f0c35ed798840615462dac`
 
+## Live update — 23 December 2026
+
+[Restricted AME graph classifications and encoding obstructions](dec23-ame-structure-increment.md): unweighted circulant classification for 8–29 parties; weighted circulant enumeration; fixed-vertex extension obstruction; restricted AME(11,6) and AME(13,42) support constraints. The verification log records exact reruns. These are structural results, not new AME existence parameters or general nonexistence claims. The frozen v1.5.0 DOI does not describe this later increment. [Proofs and reproducibility](dec23-ame-structure-increment.md) · [Certificate collection](dec23-structure-certificates.json) · [Recheck log](dec23-structure-recheck.log).
+
 ## Research highlights
 
 We investigate the mathematical structure of multipartite quantum states and related combinatorial designs, deriving exact classifications, constructions, bounds and equality conditions.
