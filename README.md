@@ -6,6 +6,16 @@
 
 **[Download the complete V1.5.0 archive](Quantum_Combinatorial_Results_v1.5.0.zip)** · 159 files including citation metadata · SHA-256: `5d0bb2ea2bfb4558a46d0694b0b1e8c9b538adb7b0f0c35ed798840615462dac`
 
+## Research highlights
+
+We investigate the mathematical structure of multipartite quantum states and related combinatorial designs, deriving exact classifications, constructions, bounds and equality conditions.
+
+- **Quantum entanglement:** classify seven-party five-dimensional stabilizer states into 32 unmarked and 125 marked classes in the stated equivalence model; prove the unrestricted eight-qutrit bound of 33 maximally entangled balanced cuts and characterize its equality spectrum.
+- **Uniform states and quantum arrays:** determine the flat rank spectrum of seven-qubit three-uniform mixed states, and study fixed-basis rank spectra, extreme points, support restrictions and restricted QOA/QMOA models.
+- **Combinatorial mathematics and quantum codes:** develop modular constructions and phase-completion criteria for magic solution arrays; derive orthogonal-array capacity, toric-design and quantum-code bounds; analyze specified complex Hadamard and MUB phase models.
+
+Version 1.5.0 contains **54 result-and-proof notes** across six research areas, with exact verification programs, certificates and literature comparisons. Known results are credited; the archive distinguishes new-result candidates from established constructions and does not claim worldwide priority.
+
 Browse the six subject collections directly via the theorem links below. The complete ZIP preserves all individual proofs, original source-code and certificate paths, and the manifest.
 
 This is a selected results-and-proofs collection, organized by mathematical subject. The separate AME parameter-existence and strict double-sum QMOA parameter-existence collections are out of scope. Single-sum projection ranks, fixed-basis spectra, extremality, classification, sparse support bounds, and restricted nonexistence results remain in this comprehensive collection. No manuscript PDF, full TeX paper, or private audit ledger is included.
