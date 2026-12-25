@@ -9,6 +9,23 @@
 
 **[Download the complete V1.5.0 archive](Quantum_Combinatorial_Results_v1.5.0.zip)** · 159 files including citation metadata · SHA-256: `5d0bb2ea2bfb4558a46d0694b0b1e8c9b538adb7b0f0c35ed798840615462dac`
 
+## Live update — 25 December 2026
+
+**Eleven-party AME structure and support constraints.** Eight scoped statements have been reviewed and added in two proof modules. These are not new ordinary AME existence parameters.
+
+| Research statement | Scope and proof |
+|---|---|
+| Saturated-point affine closure and the weight-six direction subspace | [S1](dec25-ame11-support-proof.md#support-closure), [S2](dec25-ame11-support-proof.md#saturation-bound) |
+| At most 81 saturated atoms; affine rigidity above 78 | [S2](dec25-ame11-support-proof.md#saturation-bound) |
+| General support: 972 or at least 981 | [S3](dec25-ame11-support-proof.md#support-gap) |
+| Strictly non-saturated support: 972 or at least 999 | [S3](dec25-ame11-support-proof.md#support-gap) |
+| Rigidity at 972: flat weights, index-four OA, minimum distance four | [S3](dec25-ame11-support-proof.md#support-gap) |
+| Exact maximum of 444 maximally mixed five-site reductions on ternary Golay support | [G1](dec25-golay-obstructions.md#golay-cut-maximum) |
+| At least five occupied Golay cosets for a hypothetical AME(11,3) | [G2](dec25-golay-obstructions.md#golay-four-cosets) |
+| Specific Dodecacode–Golay coupling excluded for AME(11,6) | [G3](dec25-golay-obstructions.md#dodecacode-golay-coupling) |
+
+[Exact finite verification scripts](AME11_972_verify.py) · [Golay verifier](AME11_Golay_verify.py) · [Independent replay log](dec25-ame11-recheck.log). The previous support bounds 844 and 919 are superseded, not added as separate results. AME(11,3) and AME(11,6) remain open. The fixed V1.5.0 DOI refers to the earlier archived release, not this increment.
+
 ## Live update — 23 December 2026
 
 [Restricted AME graph classifications and encoding obstructions](dec23-ame-structure-increment.md): unweighted circulant classification for 8–29 parties; weighted circulant enumeration; fixed-vertex extension obstruction; restricted AME(11,6) and AME(13,42) support constraints. The verification log records exact reruns. These are structural results, not new AME existence parameters or general nonexistence claims. The frozen v1.5.0 DOI does not describe this later increment. [Proofs and reproducibility](dec23-ame-structure-increment.md) · [Certificate collection](dec23-structure-certificates.json) · [Recheck log](dec23-structure-recheck.log).

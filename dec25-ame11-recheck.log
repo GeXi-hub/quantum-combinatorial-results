@@ -1,0 +1,24 @@
+Independent replay: 2026-12-25 UTC
+Python 3.12.16
+NumPy 2.3.5
+13880128e706333ebb0d99098bf7b49d5d542280386ca2e6207148b804ae758f  AME11_972_verify.py
+0caeffa43d41221cc2adc5eab5872d3b1a2614c513830b1b6fcaff7a88b975a2  AME11_Golay_verify.py
+AME11_972_verify.py: exit 0
+pair 5 allowed cells 47 rank 47 OK
+pair 6 allowed cells 55 rank 53 OK
+polynomials OK
+rank 4 Counter({'no_zero': 354, 'zero': 12})
+rank 3 Counter({'refined': 20250, 'line': 17145, 'common': 744, 'matrices': 381})
+All finite checks passed.
+AME11_Golay_verify.py: exit 0
+four full-weight words ['11222122122', '11121121111', '12212222111', '12221221222']
+four full-weight words ['11211112221', '11211211112', '11222122122', '11112221221']
+four full-weight words ['11211112222', '11211211111', '11222122121', '11112221221']
+missing frequencies on C+<t>, shift type 0 4
+missing frequencies on C+<t>, shift type 1 18
+low-weight shifts checked 6842
+exceptional anchored four-sets and frequency counts Counter({2: 3960, 4: 1320})
+PASS: exact finite checks for at most four Golay cosets
+Minimum nonconstant frequency coverage 66
+Golay phase example: good 444 bad 18
+Dodecacode + Golay: all 3 logical Pauli functions vanish for all 39916800 pairings
