@@ -2,6 +2,22 @@
 
 Curated by **gexi**. This living index distinguishes permanent, commit-specific references from the evolving main branch. The index itself may change; each linked commit identifies the exact recorded files, and the archived releases remain unchanged.
 
+## 25 December 2026
+
+**Eleven-party AME structural support constraints: eight scoped statements.** AME(11,3) and AME(11,6) remain open.
+
+- [Saturated lines and support bound (S1)](https://github.com/GeXi-hub/quantum-combinatorial-results/blob/f99a5f8a5a3ffa779435837426abab2cf48c1569/dec25-ame11-support-proof.md#user-content-support-closure)
+- [Saturation bound and rigidity (S2)](https://github.com/GeXi-hub/quantum-combinatorial-results/blob/f99a5f8a5a3ffa779435837426abab2cf48c1569/dec25-ame11-support-proof.md#user-content-saturation-bound)
+- [Support gaps and equality (S3)](https://github.com/GeXi-hub/quantum-combinatorial-results/blob/f99a5f8a5a3ffa779435837426abab2cf48c1569/dec25-ame11-support-proof.md#user-content-support-gap)
+- [Exact Golay cut maximum (G1)](https://github.com/GeXi-hub/quantum-combinatorial-results/blob/f99a5f8a5a3ffa779435837426abab2cf48c1569/dec25-golay-obstructions.md#user-content-golay-cut-maximum)
+- [At least five occupied cosets (G2)](https://github.com/GeXi-hub/quantum-combinatorial-results/blob/f99a5f8a5a3ffa779435837426abab2cf48c1569/dec25-golay-obstructions.md#user-content-golay-four-cosets)
+- [Specified Dodecacode–Golay coupling obstruction (G3)](https://github.com/GeXi-hub/quantum-combinatorial-results/blob/f99a5f8a5a3ffa779435837426abab2cf48c1569/dec25-golay-obstructions.md#user-content-dodecacode-golay-coupling)
+- [Replay log](https://github.com/GeXi-hub/quantum-combinatorial-results/blob/f99a5f8a5a3ffa779435837426abab2cf48c1569/dec25-ame11-recheck.log) · [Support verifier](https://github.com/GeXi-hub/quantum-combinatorial-results/blob/f99a5f8a5a3ffa779435837426abab2cf48c1569/AME11_972_verify.py) · [Golay verifier](https://github.com/GeXi-hub/quantum-combinatorial-results/blob/f99a5f8a5a3ffa779435837426abab2cf48c1569/AME11_Golay_verify.py)
+
+Suggested citation: Xi Ge (2026). *Eleven-party AME structural support constraints, research increment of 25 December 2026.* GitHub, commit `f99a5f8a5a3ffa779435837426abab2cf48c1569`. https://github.com/GeXi-hub/quantum-combinatorial-results/commit/f99a5f8a5a3ffa779435837426abab2cf48c1569
+
+The finite certificates were independently replayed; coverage review is targeted, not global priority certification. No ordinary AME existence result is asserted and the V1.5.0 DOI remains frozen.
+
 ## 23 December 2026
 
 **Quantum Combinatorial Results — incremental research update.**
