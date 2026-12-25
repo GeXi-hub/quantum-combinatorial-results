@@ -26,6 +26,10 @@
 
 [Exact finite verification scripts](AME11_972_verify.py) · [Golay verifier](AME11_Golay_verify.py) · [Independent replay log](dec25-ame11-recheck.log). The previous support bounds 844 and 919 are superseded, not added as separate results. AME(11,3) and AME(11,6) remain open. The fixed V1.5.0 DOI refers to the earlier archived release, not this increment.
 
+### Supplement: eight-party six-level extremal construction
+
+[Explicit 32-of-35 cut construction](dec25-eight-party-cut-bound.md#eight-six-construction) (64 of 70 four-site marginals), with a [tight two-party unitary upper bound](dec25-eight-party-cut-bound.md#two-site-bound) for a binary-layer product. The base case is independently certified; the full odd-multiplier family is not asserted here. [Exact verifier](verify_ame86_32cuts.py) · [Replay log](ame86-replay.log). AME(8,6) remains open.
+
 ## Live update — 23 December 2026
 
 [Restricted AME graph classifications and encoding obstructions](dec23-ame-structure-increment.md): unweighted circulant classification for 8–29 parties; weighted circulant enumeration; fixed-vertex extension obstruction; restricted AME(11,6) and AME(13,42) support constraints. The verification log records exact reruns. These are structural results, not new AME existence parameters or general nonexistence claims. The frozen v1.5.0 DOI does not describe this later increment. [Proofs and reproducibility](dec23-ame-structure-increment.md) · [Certificate collection](dec23-structure-certificates.json) · [Recheck log](dec23-structure-recheck.log).

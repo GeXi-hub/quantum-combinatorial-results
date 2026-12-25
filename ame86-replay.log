@@ -1,0 +1,4 @@
+failed cut (0, 1, 2, 7) Schmidt rank 36
+failed cut (0, 2, 3, 5) Schmidt rank 36
+failed cut (0, 2, 4, 6) Schmidt rank 324
+nonzero coefficients 6480 balanced cuts 35 successes 32 ordered marginal count 64 exact contributions 1505952
