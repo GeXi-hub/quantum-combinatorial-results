@@ -18,6 +18,14 @@ Suggested citation: Xi Ge (2026). *Eleven-party AME structural support constrain
 
 The finite certificates were independently replayed; coverage review is targeted, not global priority certification. No ordinary AME existence result is asserted and the V1.5.0 DOI remains frozen.
 
+### Eight-party six-level supplement
+
+- [Explicit 32-cut construction, E1](https://github.com/GeXi-hub/quantum-combinatorial-results/blob/3e3d0679869fa06bf6cb2ccebac9cb01aedbc6af/dec25-eight-party-cut-bound.md#user-content-eight-six-construction)
+- [Sharp scoped single two-party unitary bound, E2](https://github.com/GeXi-hub/quantum-combinatorial-results/blob/3e3d0679869fa06bf6cb2ccebac9cb01aedbc6af/dec25-eight-party-cut-bound.md#user-content-two-site-bound)
+- [Exact direct contraction verifier](https://github.com/GeXi-hub/quantum-combinatorial-results/blob/3e3d0679869fa06bf6cb2ccebac9cb01aedbc6af/verify_ame86_32cuts.py) · [Replay log](https://github.com/GeXi-hub/quantum-combinatorial-results/blob/3e3d0679869fa06bf6cb2ccebac9cb01aedbc6af/ame86-replay.log).
+
+Suggested citation: Xi Ge (2026). *Eight six-level parties: explicit 32-cut construction and a tight scoped upper bound.* GitHub, 25 December 2026, commit `3e3d0679869fa06bf6cb2ccebac9cb01aedbc6af`. https://github.com/GeXi-hub/quantum-combinatorial-results/blob/3e3d0679869fa06bf6cb2ccebac9cb01aedbc6af/dec25-eight-party-cut-bound.md
+
 ## 23 December 2026
 
 **Quantum Combinatorial Results — incremental research update.**
