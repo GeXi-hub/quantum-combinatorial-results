@@ -50,6 +50,17 @@ This is a selected results-and-proofs collection, organized by mathematical subj
 
 ## 1. AME and uniform-state structure
 
+### Open-parameter structural increment — 26 December 2026
+
+[Statements, full proofs, literature scope and exact verifiers](dec26-ame-structural-results.md).
+
+- A hypothetical AME(8,6) must have at least **1836** nonzero amplitudes and at most 756 saturated amplitudes in any local orthonormal product basis.
+- The specific G3 five-sector model of seventeen qutrits has minimum eight-uniform mixed-state rank 27; no unrestricted rank or AME nonexistence claim.
+- Six-qutrit two-body purity inequality and a conditional negative-spectrum bound relevant to AME(11,3).
+
+[Enumeration](AME86_check.py) · [G3 certificate](AME17_G3_five_sectors.py) · [Purity certificate](AME11_purity_check.py) · [Replay log](dec26-ame-recheck.log). These four living structural statements leave ordinary AME parameter counts and the frozen V1.5.0 archive and DOI unchanged.
+
+
 - [Seven-party five-dimensional stabilizer classification](01-ame-uniform-structure.md#result-01): 32 unmarked and 125 marked local-Clifford/permutation classes, with exact verification (`01-ame-uniform-structure/ame7_5_stabilizer_classification/README.md`, in the archive).
 - [Eight-qutrit balanced cuts](01-ame-uniform-structure.md#result-02): maximum 33 of 35 and equality structure for unrestricted pure states; stabilizer optimum and attainment already public (Dahbi and Gupta et al.).
 - [Adjacent flat marginal purity](01-ame-uniform-structure.md#result-03): exact bound and equality spectrum.

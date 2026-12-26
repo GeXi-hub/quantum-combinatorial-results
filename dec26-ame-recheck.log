@@ -1,0 +1,21 @@
+26 December 2026 independent replay with Python 3, NumPy where required.
+AME86_check.py:
+Counter({8: 7020, 0: 2100, 32: 180, 24: 108})
+(3, 3, 4, 4, 4, 4)
+(4, 4, 4, 4, 4, 4)
+1836
+exit status 0
+
+AME17_G3_five_sectors.py:
+(array([12, 14]), array([  134, 24176]))
+364 Counter({129: 32, 130: 28, 132: 24, 133: 20, 137: 20, 131: 20, 135: 20, 124: 16, 139: 16, 127: 12, 121: 12, 122: 12, 134: 12, 126: 12, 143: 12, 138: 8, 136: 8, 149: 8, 148: 8, 141: 8, 116: 8, 142: 8, 128: 8, 151: 4, 125: 4, 118: 4, 144: 4, 150: 4, 120: 4, 114: 4, 140: 4})
+Counter({(2, 13): 4, (4, 12): 4, (5, 12): 4, (6, 12): 4, (1, 14): 4})
+PASS
+exit status 0
+
+AME11_purity_check.py:
+25 rows verified. Deficit lower bound: 4445034208654187030961/2365300988281250000000
+-1.7499093721064816 1.6497462418981481
+exit status 0
+The numerical applications printed by this verifier require additional hypotheses not independently replayed here; the proof note records only the six-qutrit certificate and stated operator bound.
+
