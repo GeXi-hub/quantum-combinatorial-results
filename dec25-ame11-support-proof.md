@@ -96,4 +96,4 @@ Run `python3 AME11_972_verify.py` (Python 3.10+, NumPy; assertions enabled). The
 
 Targeted coverage check on 25 December 2026 did not locate the stronger stated bounds in these sources. This is not exhaustive priority certification. Basis-specific sparse support exclusion cannot rule out generic full-support realizations. No claimed optimality of 972 or existence attestation.
 
-ChatGPT assisted with organizing research records, developing and checking mathematical arguments, developing and running verification programs, literature searches, and archive preparation. Code MIT; original proofs/data CC BY 4.0; cited sources retain their own rights.
+ Code MIT; original proofs/data CC BY 4.0; cited sources retain their own rights.

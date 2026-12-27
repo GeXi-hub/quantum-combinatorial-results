@@ -1,6 +1,6 @@
 # Restricted AME graph classifications and encoding obstructions
 
-**gexi · 23 December 2026 — incremental proof record after comprehensive v1.5.0.** This is not an addition to the frozen Zenodo v1.5.0 archive. These are restricted classifications and obstructions, not new AME existence parameters in the AME atlas. The corresponding core low-rank AME existence increment is [here](https://github.com/GeXi-hub/ame-constructions-and-bounds-public/blob/643f630fa23d854b8f4e03d166cf16934e950527/docs/ame-dec23-quartic-results.md). ChatGPT assisted with organizing research records, developing and checking mathematical arguments, developing and running verification programs, literature searches, and archive preparation. It is not an author.
+**gexi · 23 December 2026 — incremental proof record after comprehensive v1.5.0.** This is not an addition to the frozen Zenodo v1.5.0 archive. These are restricted classifications and obstructions, not new AME existence parameters in the AME atlas. The corresponding core low-rank AME existence increment is [here](https://github.com/GeXi-hub/ame-constructions-and-bounds-public/blob/643f630fa23d854b8f4e03d166cf16934e950527/docs/ame-dec23-quartic-results.md). 
 
 ## D23-T4. Unweighted circulant graph states, 8 to 29 parties
 

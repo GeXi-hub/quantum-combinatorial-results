@@ -143,6 +143,6 @@ Each result note supplies a proof or a specified finite exact proof with its cer
 
 Across all 405 indexed source entries, 180 are selected in whole or in their indicated parts (including source rows consolidated into the same proof or corollary), 72 are proof dependencies, 85 are routed to separate QMOA existence work, 38 are explanatory lines, 28 are known/background, and two remain excluded from selection: one coverage-deferred bound and its weaker consequence. These are not counts of distinct novel theorems. A separate private audit records exact scope and unresolved coverage.
 
-ChatGPT assisted with organizing research records, developing and checking mathematical arguments, developing and running verification programs, literature searches, and archive preparation. ChatGPT is not an author.
+
 
 Original code is licensed under [MIT](LICENSE-CODE), and original proofs and research data under [CC BY 4.0](LICENSE-RESULTS.md), with third-party rights retained. See [citation metadata](CITATION.cff). This release contains results and proofs only, not complete manuscripts.
