@@ -83,5 +83,5 @@ For an AME(11,3) application, the extra hypotheses must be proved for the actual
 - A focused search of these topics and the prior live repository found no explicit identical statement of the four bounds. This is limited evidence, not a worldwide priority claim. The statuses of the named open parameters remain unchanged.
 - Reproduce using Python 3: `python AME86_check.py`, `python AME17_G3_five_sectors.py` (NumPy required), and `python AME11_purity_check.py` (NumPy required). Run in ordinary mode, not `-O`. See [replay log](dec26-ame-recheck.log).
 
-ChatGPT assisted with organizing research records, drafting and checking mathematical arguments, developing and running verification programs, literature searches, and archive preparation. ChatGPT is not an author. Original code MIT; original proof/data CC BY 4.0 subject to third-party rights. These records are not a replacement for peer review.
+ChatGPT assisted with organizing research records, developing and checking mathematical arguments, developing and running verification programs, literature searches, and archive preparation. ChatGPT is not an author. Original code MIT; original proof/data CC BY 4.0 subject to third-party rights. These records are not a replacement for peer review.
 
