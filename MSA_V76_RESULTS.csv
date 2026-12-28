@@ -1,0 +1,4 @@
+id,result,scope,source
+MSA-EXT-001,min max p_ij=1/(nt); positive rational attainment,"2<=l<=m<=n<=l+m−1,t=l+m−n; fixed probability table",v76 Thm 4.1
+MSA-EXT-002,kappa=d; minimum support=2md,"(2d,md,(m+1)d), odd d; general disjoint-support upper bounds",v76 Prop 4.2 and Thm 4.3
+MSA-EXT-003,exact boundary logical-size criterion and unequal-amplitude exclusions,"fixed modular support; t=1, t=2 under stated conditions; K=1 any t","v76 Cor 5.2, Thm 5.5, Cor 5.6"

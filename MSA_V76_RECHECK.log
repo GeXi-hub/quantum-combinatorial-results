@@ -1,0 +1,27 @@
+Python 3.12.16
+SciPy 1.17.0 NumPy 2.3.5
+=== Main exact and exploratory checks ===
+Path groups: 50 parameter triples, 4654 disjoint path ensembles; exact rational checks and path/SSYT equivalence passed.
+Disjoint construction: 24 parameter pairs, 96 exact matrix checks passed.
+Displayed examples: 3 exact checks passed.
+Exploratory independent LP: 540 parameter triples; all agreed (floating-point, not a proof).
+Saturated residue constructions: 161 parameter triples; exact checks passed.
+Higher-dimensional saturated lifting: 190 exact checks passed.
+Two-row classification: 4761 exact parameter checks passed.
+Even-dimension t=2 grouping: 55 exact checks passed.
+Fourier character/group hypotheses: 916 boundary cases and 1420 parity cases; exact integer checks passed.
+Non-equal-amplitude families: 6130 first-family parameter sets and 99 second-family cases; exact checks passed.
+=== Independent LP cross-checks ===
+Independent high-dimensional LP cases 1250 exact rational valid support witnesses 871 LP infeasible 379 saturated 0
+Independent maximum-entry LP: exact rational optimal witnesses 426
+=== Independent saturated supports ===
+Independent saturated high-dimensional cases: exact support witnesses 35 numerical-only candidates 0
+=== Direct four-party cross reductions ===
+(3, 4, 6, 3, 2) boundary four-party all cross-reduction max residual 2.427e-16
+(3, 4, 5, 5, 2) parity four-party all cross-reduction max residual 2.081e-16
+(3, 4, 5, 4, 2) parity four-party all cross-reduction max residual 2.030e-16
+(3, 4, 5, 2, 2) parity four-party all cross-reduction max residual 1.665e-16
+(4, 4, 6, 3, 3) even-dim four-party all cross-reduction max residual 3.878e-16
+(2, 5, 5, 3, 3) l2 four-party all cross-reduction max residual 2.491e-16
+Lemma 5.4 zero-entry regression: 2 exact zeros, all four-party cross-reduction max residual 2.635e-16
+All scripts exited successfully.

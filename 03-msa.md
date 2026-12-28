@@ -4,6 +4,10 @@ Author: gexi. Version 1.5.0.
 
 All proof notes below are reproduced from the full [versioned archive](Quantum_Combinatorial_Results_v1.5.0.zip). Paths to associated code and data refer to the original archive layout. The complete original folder structure, verification scripts, and checksums are retained in the ZIP.
 
+## 28 December — MSA v76 historical proof recovery
+
+[Three grouped results and strict proofs](MSA_V76_RECOVERED.md) · [Ledger](MSA_V76_RESULTS.csv) · [Verification](MSA_V76_VERIFICATION.zip) · [Replay](MSA_V76_RECHECK.log) · [Checksums](MSA_V76_SHA256.txt). Adds the exact largest-entry optimum, disjoint-support bounds and odd-family optimum, and four-party fixed-support pure-code boundary classifications. Earlier MSA M1/M2 existence and two-row phase results are not repeated. These are scoped mathematical results, not new unrestricted AME existence parameters. No new DOI.
+
 <a id="result-01"></a>
 ## 1. Exact modular existence and support
 Original result file: `03-msa/existence-and-support.md`
