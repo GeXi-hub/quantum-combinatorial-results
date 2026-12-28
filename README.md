@@ -9,6 +9,10 @@
 
 **[Download the complete V1.5.0 archive](Quantum_Combinatorial_Results_v1.5.0.zip)** · 159 files including citation metadata · SHA-256: `5d0bb2ea2bfb4558a46d0694b0b1e8c9b538adb7b0f0c35ed798840615462dac`
 
+## 28 December — AME structural spectrum recovery
+
+[Four infinite families and four additional parameters](AME_SCHMIDT_RECOVERED.md) · [31 finite examples](AME_SCHMIDT_POINTS.csv) · [Exact field verifier](AME_Schmidt_verify.py) · [Replay](AME_SCHMIDT_RECHECK.log) · [Checksums](AME_SCHMIDT_SHA256.txt). The operator-Schmidt argument gives continuous LU-inequivalent, nonstabilizer and indecomposable examples on specified homogeneous composite dimensions. Prior ordinary existence and previously implied joint structural properties are credited; ordinary AME counts do not change.
+
 ## 28 December — MSA v76 historical proof recovery
 
 [Three grouped results and strict proofs](MSA_V76_RECOVERED.md) · [Ledger](MSA_V76_RESULTS.csv) · [Verification](MSA_V76_VERIFICATION.zip) · [Replay](MSA_V76_RECHECK.log) · [Checksums](MSA_V76_SHA256.txt). Adds the exact largest-entry optimum, disjoint-support bounds and odd-family optimum, and four-party fixed-support pure-code boundary classifications. Earlier MSA M1/M2 existence and two-row phase results are not repeated. These are scoped mathematical results, not new unrestricted AME existence parameters. No new DOI.

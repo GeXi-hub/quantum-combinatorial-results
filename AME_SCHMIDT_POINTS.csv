@@ -1,0 +1,32 @@
+N,d,s,q,T_bitmask,site_i,u_at_zero,rank_at_zero,scope
+11,12,3,4,779,2,4,76,ordinary existence and nonstabilizer prior; factor obstruction here
+11,15,3,5,47,4,5,65,ordinary existence and nonstabilizer prior; factor obstruction here
+11,21,3,7,1299,2,7,91,ordinary existence and nonstabilizer prior; factor obstruction here
+11,24,3,8,47,4,8,152,ordinary existence and nonstabilizer prior; factor obstruction here
+11,33,3,11,47,4,11,143,ordinary existence and nonstabilizer prior; factor obstruction here
+11,39,3,13,47,4,13,169,ordinary existence and nonstabilizer prior; factor obstruction here
+11,51,3,17,47,4,17,221,ordinary existence and nonstabilizer prior; factor obstruction here
+11,57,3,19,47,4,19,247,ordinary existence and nonstabilizer prior; factor obstruction here
+11,69,3,23,47,4,23,299,ordinary existence and nonstabilizer prior; factor obstruction here
+11,87,3,29,47,4,29,377,ordinary existence and nonstabilizer prior; factor obstruction here
+11,93,3,31,47,4,31,403,ordinary existence and nonstabilizer prior; factor obstruction here
+15,24,3,8,24655,4,8,152,earlier project ordinary existence; structural extension
+15,28,4,7,20583,3,7,343,ordinary existence prior; scoped structural construction
+15,33,3,11,17575,3,11,143,both structural existence deduced from prior results; continuous spectra here
+15,35,5,7,4191,5,7,567,ordinary existence prior; scoped structural construction
+15,39,3,13,4711,3,13,169,both structural existence deduced from prior results; continuous spectra here
+15,40,5,8,4159,7,8,648,ordinary existence prior; scoped structural construction
+15,44,4,11,17799,3,11,539,ordinary existence prior; scoped structural construction
+15,51,3,17,11279,5,17,221,both structural existence deduced from prior results; continuous spectra here
+15,52,4,13,1615,4,13,637,ordinary existence prior; scoped structural construction
+15,55,5,11,2159,4,11,1001,ordinary existence prior; scoped structural construction
+15,57,3,19,734,5,19,247,both structural existence deduced from prior results; continuous spectra here
+15,65,5,13,2607,4,13,1183,ordinary existence prior; scoped structural construction
+15,68,4,17,1447,3,17,833,ordinary existence prior; scoped structural construction
+15,69,3,23,971,5,23,299,both structural existence deduced from prior results; continuous spectra here
+15,76,4,19,967,5,19,931,ordinary existence prior; scoped structural construction
+15,85,5,17,1239,3,17,1547,ordinary existence prior; scoped structural construction
+15,87,3,29,971,5,29,377,both structural existence deduced from prior results; continuous spectra here
+15,92,4,23,967,5,23,1127,ordinary existence prior; scoped structural construction
+15,93,3,31,971,5,31,403,both structural existence deduced from prior results; continuous spectra here
+15,95,5,19,351,5,19,1729,ordinary existence prior; scoped structural construction
