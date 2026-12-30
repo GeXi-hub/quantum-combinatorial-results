@@ -9,6 +9,10 @@
 
 **[Download the complete V1.5.0 archive](Quantum_Combinatorial_Results_v1.5.0.zip)** · 159 files including citation metadata · SHA-256: `5d0bb2ea2bfb4558a46d0694b0b1e8c9b538adb7b0f0c35ed798840615462dac`
 
+## 30 December — historical research proof supplement
+
+[Seven reviewed research directions](HISTORICAL_RESULTS_2026-12-30.md) · [Complete proof and verification archive](Historical_Quantum_Research_2026-12-30.zip) · [Fixed DOI 10.5281/zenodo.25791844](https://doi.org/10.5281/zenodo.25791844). Includes common-support mixed QMDS codes, full-body correlations, CP combinatorial superoperators, idempotent quantum Latin squares, Rényi-order rigidity and a fixed-spectrum witness, Barker–Golay correspondence, and scoped AME rank/moment bounds. These are verified portions, not seven claims of worldwide priority or new ordinary AME existence points. Earlier fixed versions remain unchanged.
+
 ## 28 December — AME structural spectrum recovery
 
 [Four infinite families and four additional parameters](AME_SCHMIDT_RECOVERED.md) · [31 finite examples](AME_SCHMIDT_POINTS.csv) · [Exact field verifier](AME_Schmidt_verify.py) · [Replay](AME_SCHMIDT_RECHECK.log) · [Checksums](AME_SCHMIDT_SHA256.txt). The operator-Schmidt argument gives continuous LU-inequivalent, nonstabilizer and indecomposable examples on specified homogeneous composite dimensions. Prior ordinary existence and previously implied joint structural properties are credited; ordinary AME counts do not change.
