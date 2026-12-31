@@ -9,6 +9,11 @@
 
 **[Download the complete V1.5.0 archive](Quantum_Combinatorial_Results_v1.5.0.zip)** · 159 files including citation metadata · SHA-256: `5d0bb2ea2bfb4558a46d0694b0b1e8c9b538adb7b0f0c35ed798840615462dac`
 
+## 31 December — order-six idempotent quantum Latin square classification
+
+[Three classification results, rigorous proof extracts and full reproducibility materials](liqls-order6-2026-12-31/LIQLS_ORDER6_CLASSIFICATION.md). The maximum size of a common-diagonal pointwise-orthogonal order-six family is two; the exact paired cardinalities are (6,6), (6,8), (8,8), (10,10); the single-square spectrum has only one remaining undecided cardinality, 36. The exact certificate streams were replayed successfully on 31 December. This increment is separate from, and does not alter, the 30 December fixed DOI.
+
+
 ## 30 December — historical research proof supplement
 
 [Seven reviewed research directions](HISTORICAL_RESULTS_2026-12-30.md) · [Complete proof and verification archive](Historical_Quantum_Research_2026-12-30.zip) · [Fixed DOI 10.5281/zenodo.25791844](https://doi.org/10.5281/zenodo.25791844). Includes common-support mixed QMDS codes, full-body correlations, CP combinatorial superoperators, idempotent quantum Latin squares, Rényi-order rigidity and a fixed-spectrum witness, Barker–Golay correspondence, and scoped AME rank/moment bounds. These are verified portions, not seven claims of worldwide priority or new ordinary AME existence points. Earlier fixed versions remain unchanged.
